@@ -2,6 +2,8 @@
 
 A Chrome extension that allows you to save and copy links quickly and easily. Organize your favorite links and copy them with a single click.
 
+![Quick Copy Extension](./src/assets/copy.png)
+
 ## 🚀 Features
 
 - ✅ Save links with custom title
